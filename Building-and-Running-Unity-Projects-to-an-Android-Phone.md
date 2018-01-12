@@ -1,14 +1,11 @@
 Instructions listed down below are for Android Nougat smartphones and macOS computers only. All required 
 
 **Prepare the phone**
-
 Go to Settings -> Developer Options -> and turn on USB Debugging.
 (https://technosamigos.com/enable-usb-debugging-on-android-nougat-phones/)
 
 **Build and Run in Unity**
-
 **_Required tools: Android Studio, Latest JDK_**
-
 1. Plug your Android phone to your machine.
 2. Open Unity -> Preferences
    2.1 To add SDK, open Android Studio -> Preferences -> System Settings -> Android SDK. Copy the Android SDK 
