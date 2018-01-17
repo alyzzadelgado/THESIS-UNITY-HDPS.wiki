@@ -3,6 +3,11 @@
 HuMan 3D Project (Milos Baskic)
 https://www.assetstore.unity3d.com/en/#!/content/69507
 
+**Required** (packages that need to be installed)
+
+Standard Assets
+http://u3d.as/cg6
+
 Sink, Toilet, Radiator Set
 http://u3d.as/DXW
 
